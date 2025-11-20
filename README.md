@@ -1,13 +1,13 @@
-#Google Play Store Apps – Full Data Analysis Report
+# Google Play Store Apps – Full Data Analysis Report
 
-Introduction
+# Introduction
 
 The Google Play Store is one of the world’s largest platforms for Android applications. Understanding the characteristics of its apps—such as their ratings, installs, reviews, and categories—helps developers, businesses, and analysts make data-driven decisions.
 
 This report analyzes a dataset scraped from the Google Play Store containing 10,000+ apps across multiple categories. The goal is to identify patterns, problems in raw data, insights, and recommendations.
 
 
-Project Objective
+# Project Objective
 
 The objective of this project is to:
 
@@ -23,7 +23,7 @@ The objective of this project is to:
 
 •	Provide business recommendations based on findings.
 
-Dataset Description
+# Dataset Description
 
 The dataset contains 13 columns, including:
 
@@ -46,7 +46,7 @@ Total Rows: 10,841
 The dataset includes both numerical and categorical variables.
 
 
-Data Problems Identified
+# Data Problems Identified
 
 The raw dataset contains multiple serious issues:
 
@@ -87,7 +87,7 @@ Duplicated Records
 → Removed to avoid skewing results.
 
 
-Data Cleaning & Transformation
+# Data Cleaning & Transformation
 
 Converting Formats
 
@@ -121,7 +121,7 @@ Filling Missing Values
 •	Size column left as NaN for “Varies with device” (cannot predict size reliably).
 
 
-Exploratory Data Analysis
+# Exploratory Data Analysis
 
 Category Insights
 
@@ -151,7 +151,7 @@ Categories with Highest Average Rating
 2.	EDUCATION
 3.	BOOKS & REFERENCE
 
-Rating Analysis
+# Rating Analysis
 
 •	Most apps rated between 4.0 – 4.5
 
@@ -181,7 +181,7 @@ Rating	0.05 (Very Weak)
 
 Price	-0.01 (No relationship)
 
-Key Insight:
+# Key Insight:
 
 Apps with more reviews tend to have significantly more installs.
 
@@ -193,7 +193,7 @@ Rating vs Install Category
 
 •	Apps with low installs show more rating variation and missing values.
 
-Key Insights
+# Key Insights
 
  GAME and COMMUNICATION apps dominate total installs and reviews.
  
@@ -208,7 +208,7 @@ Key Insights
  Data cleaning is essential due to inconsistencies in size, installs, and price.
  
 
-Business Recommendations
+# Business Recommendations
 
 Focus on User Engagement
 
@@ -240,7 +240,7 @@ Offer Free Versions
 
 Since most high-install apps are free, pricing affects adoption.
 
- Limitations
+# Limitations
  
 •	Dataset includes scraped data — may have inconsistencies.
 
@@ -250,7 +250,7 @@ Since most high-install apps are free, pricing affects adoption.
 
 •	Some categories are underrepresented.
 
-Conclusion
+ # Conclusion
 
 This analysis of Google Play Store apps reveals strong patterns in category popularity, user behavior, and factors influencing app success. The dataset required heavy cleaning due to missing values, incorrect formats, and duplicates.
 The strongest indicator of an app’s popularity is the number of user reviews, which directly correlates with installs. High-rated apps (4.0+) dominate the Play Store, indicating overall positive user satisfaction. Categories like GAME and COMMUNICATION remain the most competitive and widely used.
